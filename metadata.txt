@@ -4,7 +4,7 @@ qgisMinimumVersion=3.22
 qgisMaximumVersion=4.99
 supportsQt6=True
 description=Offline QGIS plugin to detect and apply official Vietnam VN-2000 EPSG codes for all 34 post-2025 provinces, 63 pre-2025 provinces, and 6-degree UTM zones (EPSG:3405, EPSG:3406).
-version=1.0.0
+version=1.0.1
 author=Lighthouse Origin (Le Sy Hoa)
 email=lesyhoa@outlook.com
 
@@ -19,4 +19,5 @@ icon=icon.png
 experimental=False
 deprecated=False
 hasProcessingProvider=no
-changelog=1.0.0 - Initial official release of Lighthouse Origin (Offline VN-2000 EPSG detector & applier for 34 post-2025 provinces, 63 pre-2025 provinces, and national 6-degree zones EPSG:3405/3406).
+changelog=1.0.1 - Fix Bandit B112 (log exception instead of silent try/except/continue in crs_detector.py).
+    1.0.0 - Initial official release of Lighthouse Origin (Offline VN-2000 EPSG detector & applier for 34 post-2025 provinces, 63 pre-2025 provinces, and national 6-degree zones EPSG:3405/3406).
