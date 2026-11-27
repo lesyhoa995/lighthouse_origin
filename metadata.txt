@@ -1,0 +1,22 @@
+[general]
+name=Lighthouse Origin
+qgisMinimumVersion=3.22
+qgisMaximumVersion=4.99
+supportsQt6=True
+description=Offline QGIS plugin to detect and apply official Vietnam VN-2000 EPSG codes for all 34 post-2025 provinces, 63 pre-2025 provinces, and 6-degree UTM zones (EPSG:3405, EPSG:3406).
+version=1.0.0
+author=Lighthouse Origin (Le Sy Hoa)
+email=lesyhoa@outlook.com
+
+about=Lighthouse Origin is a 100% offline QGIS plugin for Vietnam VN-2000 coordinate reference systems. It automatically detects standard VN-2000 EPSG codes from custom PROJ/MapInfo/DGN CRS definitions or missing-.prj layer extents, and lets users safely Assign CRS, Reproject vector/raster layers, or set Project CRS across all 34 post-merger provinces (Circular 24/2025/TT-BNNMT, effective 2025-07-01), 63 pre-merger provinces (Circular 25/2014/TT-BTNMT), and national 6-degree UTM zones (EPSG:3405, EPSG:3406). Requires no external Python packages and works completely offline.
+
+tracker=https://github.com/YOUR_USERNAME/lighthouse_origin/issues
+repository=https://github.com/YOUR_USERNAME/lighthouse_origin
+homepage=https://github.com/YOUR_USERNAME/lighthouse_origin
+tags=VN-2000,EPSG,CRS,Vietnam,Projection,Offline,MapInfo,Lighthouse Origin
+category=Plugins
+icon=icon.png
+experimental=False
+deprecated=False
+hasProcessingProvider=no
+changelog=1.0.0 - Initial official release of Lighthouse Origin (Offline VN-2000 EPSG detector & applier for 34 post-2025 provinces, 63 pre-2025 provinces, and national 6-degree zones EPSG:3405/3406).
