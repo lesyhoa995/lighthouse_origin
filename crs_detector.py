@@ -7,7 +7,10 @@ Supports:
   3. Offline spatial heuristic via inverse projection when a layer has no CRS (.prj missing).
 """
 
+import logging
 import re
+
+_LOGGER = logging.getLogger(__name__)
 from .vn2000_data import (
     TM3_LON_TO_EPSG,
     POST_2025_ENTRIES,
@@ -97,7 +100,8 @@ def detect_candidates_by_extent(cx: float, cy: float, transform_fn):
     for ref_lon, epsg in sorted(TM3_LON_TO_EPSG.items()):
         try:
             lon, lat = transform_fn(cx, cy, epsg)
-        except Exception:
+        except (ValueError, RuntimeError) as exc:
+            _LOGGER.debug("Skipping EPSG:%s during extent check: %s", epsg, exc)
             continue
 
         if abs(lon - ref_lon) > 1.8:
